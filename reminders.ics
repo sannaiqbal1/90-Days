@@ -11,8 +11,8 @@ DTEND:20261130T080500
 RRULE:FREQ=DAILY;UNTIL=20270301T000000
 SUMMARY:90 Days · Morning intention
 DESCRIPTION:Open 90 Days and set today's intention.\nhttps://sannaiqbal1.gi
- thub.io/90-days/
-URL:https://sannaiqbal1.github.io/90-days/
+ thub.io/90-Days/
+URL:https://sannaiqbal1.github.io/90-Days/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -28,8 +28,8 @@ DTEND:20261130T211000
 RRULE:FREQ=DAILY;UNTIL=20270301T000000
 SUMMARY:90 Days · Evening check-in
 DESCRIPTION:Tick your habits and answer the three evening questions.\nhttps
- ://sannaiqbal1.github.io/90-days/
-URL:https://sannaiqbal1.github.io/90-days/
+ ://sannaiqbal1.github.io/90-Days/
+URL:https://sannaiqbal1.github.io/90-Days/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -45,8 +45,8 @@ DTEND:20261206T181500
 RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270301T000000
 SUMMARY:90 Days · Sunday check-in + backup
 DESCRIPTION:Do your weekly review, then tap Export backup.\nhttps://sannaiq
- bal1.github.io/90-days/
-URL:https://sannaiqbal1.github.io/90-days/
+ bal1.github.io/90-Days/
+URL:https://sannaiqbal1.github.io/90-Days/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

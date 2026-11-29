@@ -3,7 +3,7 @@
   When the app is updated, change VERSION below — phones then fetch the new files
   the next time the app is opened with an internet connection.
 */
-const VERSION = '2026-11-29.1';
+const VERSION = '2026-11-29.2';
 const CACHE = '90days-' + VERSION;
 const FILES = [
   './',

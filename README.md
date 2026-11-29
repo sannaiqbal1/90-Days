@@ -2,7 +2,7 @@
 
 A personal journal and habit app for a 90-day plan. It runs in the browser and can be added to an iPhone home screen, where it opens full screen and works offline.
 
-**Open the app:** https://sannaiqbal1.github.io/90-days/
+**Open the app:** https://sannaiqbal1.github.io/90-Days/
 
 ## Privacy
 
