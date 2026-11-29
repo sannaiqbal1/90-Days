@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//90 Days//Reminders//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:90 Days
+BEGIN:VEVENT
+UID:90days-morning@sannaiqbal1.github.io
+DTSTAMP:20261129T180000Z
+DTSTART:20261130T080000
+DTEND:20261130T080500
+RRULE:FREQ=DAILY;UNTIL=20270301T000000
+SUMMARY:90 Days · Morning intention
+DESCRIPTION:Open 90 Days and set today's intention.\nhttps://sannaiqbal1.gi
+ thub.io/90-days/
+URL:https://sannaiqbal1.github.io/90-days/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:90 Days · Morning intention
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90days-evening@sannaiqbal1.github.io
+DTSTAMP:20261129T180000Z
+DTSTART:20261130T210000
+DTEND:20261130T211000
+RRULE:FREQ=DAILY;UNTIL=20270301T000000
+SUMMARY:90 Days · Evening check-in
+DESCRIPTION:Tick your habits and answer the three evening questions.\nhttps
+ ://sannaiqbal1.github.io/90-days/
+URL:https://sannaiqbal1.github.io/90-days/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:90 Days · Evening check-in
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:90days-sunday@sannaiqbal1.github.io
+DTSTAMP:20261129T180000Z
+DTSTART:20261206T180000
+DTEND:20261206T181500
+RRULE:FREQ=WEEKLY;BYDAY=SU;UNTIL=20270301T000000
+SUMMARY:90 Days · Sunday check-in + backup
+DESCRIPTION:Do your weekly review, then tap Export backup.\nhttps://sannaiq
+ bal1.github.io/90-days/
+URL:https://sannaiqbal1.github.io/90-days/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:90 Days · Sunday check-in + backup
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
