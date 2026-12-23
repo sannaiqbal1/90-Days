@@ -10,7 +10,7 @@
    ========================================================= */
 const STORE_KEY = 'ninety-day-journal';
 const APP_ID = 'ninety-day-journal';
-const APP_VERSION = '1.0';
+const APP_VERSION = '1.1';
 
 function emptyData() {
   return {
@@ -714,6 +714,12 @@ function renderSetup(firstTime) {
     </section>
 
     ${firstTime ? '' : backupCardHTML()}
+    ${firstTime ? '' : `
+    <section class="card">
+      <h2>Start over</h2>
+      <p class="hint">Deletes everything on this phone: setup, journal, habit ticks, finished sessions and weekly reviews. Export a backup first if you might want any of it.</p>
+      <button class="btn btn-danger btn-block" id="eraseBtn">Erase everything</button>
+    </section>`}
     ${firstTime ? '' : `<p class="hint" style="text-align:center">App version ${APP_VERSION}</p>`}
 
     <div class="savebar">
@@ -762,6 +768,8 @@ function renderSetup(firstTime) {
   if (imp) imp.onclick = startImport;
   const exp = view.querySelector('#exportBtn');
   if (exp) exp.onclick = exportBackup;
+  const erase = view.querySelector('#eraseBtn');
+  if (erase) erase.onclick = eraseEverything;
 }
 
 // One pasted line: "Title | 2h | Checkpoint | Phase: SQL | Resource: Alex The Analyst"
@@ -985,6 +993,17 @@ function markExported() {
     const line = view.querySelector('.meta-line');
     if (line) line.textContent = 'Last backup: just now';
   }
+}
+
+// Two confirmations, because this can't be undone.
+function eraseEverything() {
+  if (!confirm('Erase everything in this app? Your setup, journal, habits, sessions and weekly reviews will be deleted from this phone.')) return;
+  if (!confirm('Last check: this cannot be undone. Erase now?')) return;
+  try { localStorage.removeItem(STORE_KEY); } catch (e) { console.error(e); }
+  Store.data = emptyData();
+  history.replaceState(null, '', location.pathname);
+  route();
+  toast('Everything erased. Set up your 90 days.');
 }
 
 const importInput = document.getElementById('importFile');
